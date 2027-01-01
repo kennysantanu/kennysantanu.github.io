@@ -5,3 +5,7 @@
   header a[href="#top"] span { display: none; }
 }
 header a[href="#top"] span { white-space: nowrap; }
+
+@media (min-width: 768px) {
+  .hero-photo { margin-top: 2.2rem; }
+}
